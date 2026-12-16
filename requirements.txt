@@ -1,0 +1,5 @@
+torch>=2.5
+torchvision>=0.20
+numpy>=1.26
+opencv-python-headless>=4.10
+pyarrow>=16

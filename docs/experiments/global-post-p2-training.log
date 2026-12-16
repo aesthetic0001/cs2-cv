@@ -1,0 +1,114 @@
+{"event": "started", "device": "NVIDIA GeForce RTX 3080", "start_step": 0, "total": 1154701, "seed": 42, "window": 105000, "permutation": "fc414a7b09b4123db174f8cb92dacf21aa56ca57cc5deee00cc41c3e14679a4a"}
+{"event": "window", "step": 1, "seconds": 348.1378860270197}
+{"event": "progress", "step": 10, "frames": 240, "seconds": 352.12800780602265, "fps": 0.6815703229497416, "updates": 10}
+{"event": "progress", "step": 500, "frames": 12000, "seconds": 513.8894549400138, "fps": 23.35132562975194, "updates": 499}
+{"event": "progress", "step": 1000, "frames": 24000, "seconds": 682.8252816540189, "fps": 35.14808347732001, "updates": 999}
+{"event": "progress", "step": 1500, "frames": 36000, "seconds": 850.7288555570121, "fps": 42.31665561223865, "updates": 1499}
+{"event": "progress", "step": 2000, "frames": 48000, "seconds": 1018.2036108090251, "fps": 47.141848143576176, "updates": 1998}
+{"event": "progress", "step": 2500, "frames": 60000, "seconds": 1185.6044837660156, "fps": 50.60709606074775, "updates": 2498}
+{"event": "progress", "step": 3000, "frames": 72000, "seconds": 1353.0422824910202, "fps": 53.21341463730484, "updates": 2998}
+{"event": "progress", "step": 3500, "frames": 84000, "seconds": 1520.440518064017, "fps": 55.24714646973335, "updates": 3498}
+{"event": "progress", "step": 4000, "frames": 96000, "seconds": 1688.1392444700177, "fps": 56.867346881766665, "updates": 3997}
+{"event": "window", "step": 4376, "seconds": 1813.926328949019}
+{"event": "progress", "step": 4500, "frames": 108000, "seconds": 1856.0375024320092, "fps": 58.188479412988734, "updates": 4497}
+{"event": "progress", "step": 5000, "frames": 120000, "seconds": 2024.3066028610046, "fps": 59.27955766700603, "updates": 4997}
+{"event": "progress", "step": 5500, "frames": 132000, "seconds": 2194.320467769023, "fps": 60.15529724981561, "updates": 5497}
+{"event": "progress", "step": 6000, "frames": 144000, "seconds": 2363.0112035310012, "fps": 60.939194780297115, "updates": 5996}
+{"event": "progress", "step": 6500, "frames": 156000, "seconds": 2531.195585575013, "fps": 61.630954513758525, "updates": 6496}
+{"event": "progress", "step": 7000, "frames": 168000, "seconds": 2699.0695533860126, "fps": 62.243672005133085, "updates": 6996}
+{"event": "progress", "step": 7500, "frames": 180000, "seconds": 2866.7783792710106, "fps": 62.78825084685199, "updates": 7496}
+{"event": "progress", "step": 8000, "frames": 192000, "seconds": 3034.6985082310275, "fps": 63.268228945721454, "updates": 7995}
+{"event": "progress", "step": 8500, "frames": 204000, "seconds": 3202.3483443700243, "fps": 63.70325088419808, "updates": 8495}
+{"event": "window", "step": 8751, "seconds": 3286.2133246980084}
+{"event": "progress", "step": 9000, "frames": 216000, "seconds": 3370.7226570330095, "fps": 64.08121402373945, "updates": 8995}
+{"event": "progress", "step": 9500, "frames": 228000, "seconds": 3538.840740479005, "fps": 64.42787814439446, "updates": 9495}
+{"event": "progress", "step": 10000, "frames": 240000, "seconds": 3707.652997355006, "fps": 64.73097675840027, "updates": 9994}
+{"event": "progress", "step": 10500, "frames": 252000, "seconds": 3875.6343958990183, "fps": 65.02161304653825, "updates": 10494}
+{"event": "progress", "step": 11000, "frames": 264000, "seconds": 4043.3554584370286, "fps": 65.29230554022327, "updates": 10994}
+{"event": "progress", "step": 11500, "frames": 276000, "seconds": 4211.142548070027, "fps": 65.54040782269202, "updates": 11494}
+{"event": "progress", "step": 12000, "frames": 288000, "seconds": 4379.09687829201, "fps": 65.76698529499748, "updates": 11994}
+{"event": "milestone", "percent": 25, "step": 12029, "frames": 288696, "updates": 12023, "seconds": 4388.8249839440105}
+{"event": "progress", "step": 12500, "frames": 300000, "seconds": 4546.820428808016, "fps": 65.98017333150922, "updates": 12493}
+{"event": "progress", "step": 13000, "frames": 312000, "seconds": 4714.427106849005, "fps": 66.17983329230692, "updates": 12993}
+{"event": "window", "step": 13126, "seconds": 4756.420635843009}
+{"event": "progress", "step": 13500, "frames": 324000, "seconds": 4882.772198896011, "fps": 66.35574767818495, "updates": 13493}
+{"event": "progress", "step": 14000, "frames": 336000, "seconds": 5052.137101710017, "fps": 66.50650867852987, "updates": 13993}
+{"event": "progress", "step": 14500, "frames": 348000, "seconds": 5220.639211665024, "fps": 66.65850404341808, "updates": 14492}
+{"event": "progress", "step": 15000, "frames": 360000, "seconds": 5388.5830033990205, "fps": 66.80791587935428, "updates": 14992}
+{"event": "progress", "step": 15500, "frames": 372000, "seconds": 5556.586080723006, "fps": 66.94758158980892, "updates": 15492}
+{"event": "progress", "step": 16000, "frames": 384000, "seconds": 5724.39865959101, "fps": 67.0812818664582, "updates": 15992}
+{"event": "progress", "step": 16500, "frames": 396000, "seconds": 5892.4504929160175, "fps": 67.20463760808452, "updates": 16491}
+{"event": "progress", "step": 17000, "frames": 408000, "seconds": 6060.172184218012, "fps": 67.32481975718767, "updates": 16991}
+{"event": "progress", "step": 17500, "frames": 420000, "seconds": 6227.966499653005, "fps": 67.43774232301998, "updates": 17491}
+{"event": "window", "step": 17501, "seconds": 6228.197172638}
+{"event": "progress", "step": 18000, "frames": 432000, "seconds": 6397.305913650023, "fps": 67.52842615799182, "updates": 17990}
+{"event": "progress", "step": 18500, "frames": 444000, "seconds": 6565.381671178009, "fps": 67.62744684732613, "updates": 18490}
+{"event": "progress", "step": 19000, "frames": 456000, "seconds": 6733.638122588018, "fps": 67.71970689519921, "updates": 18990}
+{"event": "progress", "step": 19500, "frames": 468000, "seconds": 6901.308488835028, "fps": 67.81322712310757, "updates": 19490}
+{"event": "progress", "step": 20000, "frames": 480000, "seconds": 7069.131082446023, "fps": 67.90084869014947, "updates": 19990}
+{"event": "progress", "step": 20500, "frames": 492000, "seconds": 7237.058705587027, "fps": 67.98341978629726, "updates": 20490}
+{"event": "progress", "step": 21000, "frames": 504000, "seconds": 7405.021036939026, "fps": 68.06192683124851, "updates": 20990}
+{"event": "progress", "step": 21500, "frames": 516000, "seconds": 7572.829822269006, "fps": 68.13833297595399, "updates": 21490}
+{"event": "window", "step": 21876, "seconds": 7698.493358943}
+{"event": "progress", "step": 22000, "frames": 528000, "seconds": 7740.652265496028, "fps": 68.21130595848634, "updates": 21990}
+{"event": "progress", "step": 22500, "frames": 540000, "seconds": 7909.231976163021, "fps": 68.27464431786314, "updates": 22489}
+{"event": "progress", "step": 23000, "frames": 552000, "seconds": 8077.592003682017, "fps": 68.33719749009127, "updates": 22989}
+{"event": "progress", "step": 23500, "frames": 564000, "seconds": 8245.409941886028, "fps": 68.40169306015032, "updates": 23489}
+{"event": "progress", "step": 24000, "frames": 576000, "seconds": 8413.162571363006, "fps": 68.46414711640155, "updates": 23989}
+{"event": "milestone", "percent": 50, "step": 24057, "frames": 577368, "updates": 24046, "seconds": 8432.326285434014}
+{"event": "progress", "step": 24500, "frames": 588000, "seconds": 8581.098660085001, "fps": 68.52269427166515, "updates": 24488}
+{"event": "progress", "step": 25000, "frames": 600000, "seconds": 8748.833461164002, "fps": 68.5805716457394, "updates": 24988}
+{"event": "progress", "step": 25500, "frames": 612000, "seconds": 8916.542232348002, "fps": 68.63647185786294, "updates": 25488}
+{"event": "progress", "step": 26000, "frames": 624000, "seconds": 9084.136594693002, "fps": 68.69117317814705, "updates": 25988}
+{"event": "window", "step": 26251, "seconds": 9168.005664090015}
+{"event": "progress", "step": 26500, "frames": 636000, "seconds": 9252.706582053012, "fps": 68.73664417648516, "updates": 26488}
+{"event": "progress", "step": 27000, "frames": 648000, "seconds": 9420.871706055012, "fps": 68.78344384878052, "updates": 26987}
+{"event": "progress", "step": 27500, "frames": 660000, "seconds": 9589.840387174016, "fps": 68.82283472441529, "updates": 27487}
+{"event": "progress", "step": 28000, "frames": 672000, "seconds": 9757.753469271003, "fps": 68.86831094024399, "updates": 27987}
+{"event": "progress", "step": 28500, "frames": 684000, "seconds": 9925.644764705008, "fps": 68.91239976996383, "updates": 28487}
+{"event": "progress", "step": 29000, "frames": 696000, "seconds": 10093.479894334014, "fps": 68.95540559710238, "updates": 28987}
+{"event": "progress", "step": 29500, "frames": 708000, "seconds": 10261.19852346601, "fps": 68.9977879660838, "updates": 29486}
+{"event": "progress", "step": 30000, "frames": 720000, "seconds": 10428.860903548019, "fps": 69.03917950953279, "updates": 29986}
+{"event": "progress", "step": 30500, "frames": 732000, "seconds": 10596.430501454015, "fps": 69.07986608316422, "updates": 30486}
+{"event": "window", "step": 30626, "seconds": 10638.40335721802}
+{"event": "progress", "step": 31000, "frames": 744000, "seconds": 10764.595971354021, "fps": 69.11545978872593, "updates": 30986}
+{"event": "progress", "step": 31500, "frames": 756000, "seconds": 10932.848309216002, "fps": 69.1494090668686, "updates": 31485}
+{"event": "progress", "step": 32000, "frames": 768000, "seconds": 11101.087071833026, "fps": 69.1824138510416, "updates": 31985}
+{"event": "progress", "step": 32500, "frames": 780000, "seconds": 11269.048689244024, "fps": 69.21613540852717, "updates": 32485}
+{"event": "progress", "step": 33000, "frames": 792000, "seconds": 11436.791929558007, "fps": 69.2501887660562, "updates": 32985}
+{"event": "progress", "step": 33500, "frames": 804000, "seconds": 11604.534922138002, "fps": 69.28325912193233, "updates": 33485}
+{"event": "progress", "step": 34000, "frames": 816000, "seconds": 11772.229668585001, "fps": 69.3156711151798, "updates": 33984}
+{"event": "progress", "step": 34500, "frames": 828000, "seconds": 11939.837163357006, "fps": 69.34767942573845, "updates": 34484}
+{"event": "progress", "step": 35000, "frames": 840000, "seconds": 12107.577308051026, "fps": 69.3780414221626, "updates": 34984}
+{"event": "window", "step": 35001, "seconds": 12108.296717609017}
+{"event": "progress", "step": 35500, "frames": 852000, "seconds": 12275.997575179004, "fps": 69.40372827399948, "updates": 35484}
+{"event": "progress", "step": 36000, "frames": 864000, "seconds": 12444.601527865016, "fps": 69.42769505840715, "updates": 35983}
+{"event": "milestone", "percent": 75, "step": 36085, "frames": 866040, "updates": 36068, "seconds": 12473.097858338006}
+{"event": "progress", "step": 36500, "frames": 876000, "seconds": 12613.381755598006, "fps": 69.45005050776476, "updates": 36482}
+{"event": "progress", "step": 37000, "frames": 888000, "seconds": 12781.058966056007, "fps": 69.47781106075438, "updates": 36982}
+{"event": "progress", "step": 37500, "frames": 900000, "seconds": 12948.696504566004, "fps": 69.50506560120856, "updates": 37482}
+{"event": "progress", "step": 38000, "frames": 912000, "seconds": 13116.235820856004, "fps": 69.53214416516036, "updates": 37982}
+{"event": "progress", "step": 38500, "frames": 924000, "seconds": 13283.978363156028, "fps": 69.55747553479715, "updates": 38482}
+{"event": "progress", "step": 39000, "frames": 936000, "seconds": 13451.67452565502, "fps": 69.58241505285173, "updates": 38982}
+{"event": "window", "step": 39376, "seconds": 13577.621009352006}
+{"event": "progress", "step": 39500, "frames": 948000, "seconds": 13619.905671609013, "fps": 69.60400628736559, "updates": 39482}
+{"event": "progress", "step": 40000, "frames": 960000, "seconds": 13788.365961362026, "fps": 69.6239135725094, "updates": 39981}
+{"event": "progress", "step": 40500, "frames": 972000, "seconds": 13957.194899264025, "fps": 69.64150081842408, "updates": 40481}
+{"event": "progress", "step": 41000, "frames": 984000, "seconds": 14125.677509744011, "fps": 69.66037553393305, "updates": 40981}
+{"event": "progress", "step": 41500, "frames": 996000, "seconds": 14293.620768274006, "fps": 69.68143454671142, "updates": 41481}
+{"event": "progress", "step": 42000, "frames": 1008000, "seconds": 14461.327266993001, "fps": 69.70314559581897, "updates": 41980}
+{"event": "progress", "step": 42500, "frames": 1020000, "seconds": 14629.164197037026, "fps": 69.72373720479463, "updates": 42480}
+{"event": "progress", "step": 43000, "frames": 1032000, "seconds": 14796.877728530002, "fps": 69.74444331659177, "updates": 42980}
+{"event": "progress", "step": 43500, "frames": 1044000, "seconds": 14964.445011538017, "fps": 69.76536712153681, "updates": 43480}
+{"event": "window", "step": 43751, "seconds": 15048.110980573023}
+{"event": "progress", "step": 44000, "frames": 1056000, "seconds": 15131.72739865302, "fps": 69.7871414266954, "updates": 43980}
+{"event": "progress", "step": 44500, "frames": 1068000, "seconds": 15298.63226113902, "fps": 69.81016222691301, "updates": 44480}
+{"event": "progress", "step": 45000, "frames": 1080000, "seconds": 15465.358369108028, "fps": 69.8334932966891, "updates": 44980}
+{"event": "progress", "step": 45500, "frames": 1092000, "seconds": 15631.956910415, "fps": 69.85689675695309, "updates": 45480}
+{"event": "progress", "step": 46000, "frames": 1104000, "seconds": 15798.692310312006, "fps": 69.87920128550167, "updates": 45980}
+{"event": "progress", "step": 46500, "frames": 1116000, "seconds": 15965.408793874027, "fps": 69.90112275911234, "updates": 46479}
+{"event": "progress", "step": 47000, "frames": 1128000, "seconds": 16132.078834363027, "fps": 69.9227924424248, "updates": 46979}
+{"event": "progress", "step": 47500, "frames": 1140000, "seconds": 16298.66184034702, "fps": 69.94439243950397, "updates": 47479}
+{"event": "progress", "step": 48000, "frames": 1152000, "seconds": 16465.26932394301, "fps": 69.96545135917192, "updates": 47979}
+{"event": "milestone", "percent": 100, "step": 48113, "frames": 1154701, "updates": 48091, "seconds": 16503.40907077602}
+{"event": "complete", "frames": 1154701, "clips": 1740, "seconds": 16505.04031025502}
